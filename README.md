@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Charles Cicchella
 
-<!--
-**ccicchella/ccicchella** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software engineer and recent Michigan State University CS graduate (College of Engineering) with a minor in Business.
 
-Here are some ideas to get you started:
+I've built production software used by clients at Results at Hand, developed a blockchain-backed manufacturing tracking system for Magna International as part of my senior capstone, and have experience across the full stack — Node.js, Vue.js, Python, SQL, and JavaScript.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Currently seeking entry-level software engineering roles. Open to remote and on-site opportunities.
+
+## Skills
+
+**Languages:** Python, C++, Java, JavaScript, TypeScript, PHP, SQL, HTML
+
+**Technologies:** Node.js, Vue.js, Git, Docker, Linux, GCP, Postman, LLMs, Ollama
+
+**Certifications:** Microsoft Technology Associate — Python & JavaScript
+
+## Connect
+
+📧 cicchel4@msu.edu
+
+🔗 [LinkedIn](https://linkedin.com/in/ccicchella)
